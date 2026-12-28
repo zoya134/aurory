@@ -4,7 +4,7 @@ import './App.css'
 const vendorContact = {
   name: 'King of Jodhpur',
   whatsapp:
-    'https://wa.me/919887502418?text=Hello%20Aurory%20Talent%20Desk%2C%20I%20would%20like%20to%20know%20more%20about%20a%20professional%20bikini%20model.',
+    'https://wa.me/919887502418?text=Hello%20Aurory%20Talent%20Desk%2C%20I%20would%20like%20to%20know%20more%20about%20a%20professional%20Call%20Girls.',
   telegram: 'https://t.me/aurorytalentdesk',
 }
 
@@ -260,8 +260,8 @@ function Header() {
 
   return (
     <header className={`site-header${isScrolled ? ' site-header-scrolled' : ''}`}>
-      <a className="brand" href="/" aria-label="Aurory home">
-        Aurory
+      <a className="brand" href="/" aria-label="Jodhpur Call Girl home">
+        Jodhpur Call Girl
       </a>
 
       <nav className="header-nav" aria-label="Primary navigation">
@@ -823,7 +823,7 @@ function BrowseSection({ id, title, items, filterType }) {
 function Footer() {
   return (
     <footer className="site-footer">
-      <p className="footer-brand">Aurory</p>
+      <p className="footer-brand">Jodhpur Call Girl</p>
 
       <p>
         Premium call girl discovery. Contact is handled only through listed
