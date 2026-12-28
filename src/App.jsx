@@ -525,9 +525,9 @@ function AllModelsPage() {
             </p>
           </div>
 
-          <div className="filter-panel" aria-label="Call girl search and filters">
+          <div className="filter-panel" aria-label="Model search and filters">
             <label>
-              <span>Search Call girls</span>
+              <span>Search models</span>
 
               <input
                 type="search"
@@ -853,8 +853,8 @@ function HomePage() {
           id="recently-added"
           eyebrow="Recently added"
           title="Discover More"
-          description="Additional profiles for resortwear, swimwear, beauty, and lifestyle campaigns."
-          Call girls={moreModels}
+          description="Additional sample profiles for resortwear, swimwear, beauty, and lifestyle campaigns."
+          models={moreModels}
         />
 
         <BrowseSection
