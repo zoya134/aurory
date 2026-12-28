@@ -2,9 +2,9 @@ import { useEffect, useMemo, useRef, useState } from 'react'
 import './App.css'
 
 const vendorContact = {
-  name: 'Sample Vendor: Aurory Talent Desk',
+  name: 'King of Jodhpur',
   whatsapp:
-    'https://wa.me/919876543210?text=Hello%20Aurory%20Talent%20Desk%2C%20I%20would%20like%20to%20know%20more%20about%20a%20professional%20bikini%20model.',
+    'https://wa.me/919887502418?text=Hello%20Aurory%20Talent%20Desk%2C%20I%20would%20like%20to%20know%20more%20about%20a%20professional%20bikini%20model.',
   telegram: 'https://t.me/aurorytalentdesk',
 }
 
@@ -12,12 +12,12 @@ const featuredModels = [
   {
     id: 1,
     name: 'Mira Kaul',
-    city: 'Mumbai',
+    city: 'Jodhpur',
     category: 'Editorial Bikini',
     detail:
-      'Professional bikini model with refined editorial, resortwear, and controlled studio portfolio work.',
+      'Professional call girl with refined editorial, resortwear, and controlled studio portfolio work.',
     biography:
-      'Mira is a professional bikini model focused on refined editorial swimwear, resortwear, and studio-led fashion campaigns. Her portfolio is built around composed posing, clean movement, and polished visual direction for premium brands.',
+      'Mira is a professional call girl focused on refined editorial swimwear, resortwear, and studio-led fashion campaigns. Her portfolio is built around composed posing, clean movement, and polished visual direction for premium brands.',
     details: ['Editorial swimwear', 'Studio campaigns', 'Resortwear lookbooks'],
     image:
       'https://images.unsplash.com/photo-1599470609787-113eac30917d?auto=format&fit=crop&w=900&q=80',
@@ -25,7 +25,7 @@ const featuredModels = [
   {
     id: 2,
     name: 'Anaya Rao',
-    city: 'Bengaluru',
+    city: 'Jodhpur',
     category: 'Commercial Swimwear',
     detail:
       'Experienced in premium swimwear campaigns, lifestyle shoots, and polished brand content.',
@@ -38,7 +38,7 @@ const featuredModels = [
   {
     id: 3,
     name: 'Sia Mehta',
-    city: 'Delhi',
+    city: 'Jodhpur',
     category: 'Runway Swimwear',
     detail:
       'Confident runway presence for resort collections, designer swimwear, and fashion presentations.',
@@ -51,7 +51,7 @@ const featuredModels = [
   {
     id: 4,
     name: 'Ira Sen',
-    city: 'Goa',
+    city: 'Jodhpur',
     category: 'Resort Lifestyle',
     detail:
       'Natural-light specialist for beachwear, resort, travel, and contemporary lifestyle productions.',
@@ -64,7 +64,7 @@ const featuredModels = [
   {
     id: 21,
     name: 'Anaya Rao',
-    city: 'Bengaluru',
+    city: 'Jodhpur',
     category: 'Commercial Swimwear',
     detail:
       'Experienced in premium swimwear campaigns, lifestyle shoots, and polished brand content.',
@@ -77,7 +77,7 @@ const featuredModels = [
   {
     id: 22,
     name: 'Anaya Rao',
-    city: 'Bengaluru',
+    city: 'Jodhpur',
     category: 'Commercial Swimwear',
     detail:
       'Experienced in premium swimwear campaigns, lifestyle shoots, and polished brand content.',
@@ -90,7 +90,7 @@ const featuredModels = [
   {
     id: 23,
     name: 'Anaya Rao',
-    city: 'Bengaluru',
+    city: 'Jodhpur',
     category: 'Commercial Swimwear',
     detail:
       'Experienced in premium swimwear campaigns, lifestyle shoots, and polished brand content.',
@@ -106,12 +106,12 @@ const moreModels = [
   {
     id: 19,
     name: 'Mira Kaul',
-    city: 'Mumbai',
+    city: 'Jodhpur',
     category: 'Editorial Bikini',
     detail:
-      'Professional bikini model with refined editorial, resortwear, and controlled studio portfolio work.',
+      'Professional call girl with refined editorial, resortwear, and controlled studio portfolio work.',
     biography:
-      'Mira is a professional bikini model focused on refined editorial swimwear, resortwear, and studio-led fashion campaigns. Her portfolio is built around composed posing, clean movement, and polished visual direction for premium brands.',
+      'Mira is a professional call girl focused on refined editorial swimwear, resortwear, and studio-led fashion campaigns. Her portfolio is built around composed posing, clean movement, and polished visual direction for premium brands.',
     details: ['Editorial swimwear', 'Studio campaigns', 'Resortwear lookbooks'],
     image:
       'https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=900&q=80',
@@ -119,7 +119,7 @@ const moreModels = [
   {
     id: 20,
     name: 'Anaya Rao',
-    city: 'Bengaluru',
+    city: 'Jodhpur',
     category: 'Commercial Swimwear',
     detail:
       'Experienced in premium swimwear campaigns, lifestyle shoots, and polished brand content.',
@@ -132,7 +132,7 @@ const moreModels = [
   {
     id: 30,
     name: 'Sia Mehta',
-    city: 'Delhi',
+    city: 'Jodhpur',
     category: 'Runway Swimwear',
     detail:
       'Confident runway presence for resort collections, designer swimwear, and fashion presentations.',
@@ -145,7 +145,7 @@ const moreModels = [
   {
     id: 40,
     name: 'Ira Sen',
-    city: 'Goa',
+    city: 'Jodhpur',
     category: 'Resort Lifestyle',
     detail:
       'Natural-light specialist for beachwear, resort, travel, and contemporary lifestyle productions.',
@@ -158,10 +158,10 @@ const moreModels = [
   {
     id: 5,
     name: 'Naina Shah',
-    city: 'Hyderabad',
+    city: 'Jodhpur',
     category: 'Fitness Swimwear',
     detail:
-      'Athletic bikini model suited for wellness, active swimwear, and resort fitness campaigns.',
+      'Athletic call girl suited for wellness, active swimwear, and resort fitness campaigns.',
     biography:
       'Naina brings an athletic, composed presence to wellness swimwear, active resort campaigns, and clean fitness-oriented productions for premium visual brands.',
     details: ['Fitness swimwear', 'Wellness campaigns', 'Active resort shoots'],
@@ -171,7 +171,7 @@ const moreModels = [
   {
     id: 6,
     name: 'Leah Dsouza',
-    city: 'Pune',
+    city: 'Jodhpur',
     category: 'Beauty Swimwear',
     detail:
       'Polished camera presence for beauty-led swimwear editorials and clean commercial shoots.',
@@ -184,7 +184,7 @@ const moreModels = [
   {
     id: 7,
     name: 'Tara Kapoor',
-    city: 'Mumbai',
+    city: 'Jodhpur',
     category: 'Resort Lifestyle',
     detail:
       'Experienced in destination resort, beachwear, and high-end hospitality campaign imagery.',
@@ -197,7 +197,7 @@ const moreModels = [
   {
     id: 8,
     name: 'Rhea Nair',
-    city: 'Goa',
+    city: 'Jodhpur',
     category: 'Commercial Swimwear',
     detail:
       'Reliable commercial model for swimwear catalogues, social campaigns, and lookbook shoots.',
@@ -211,15 +211,10 @@ const moreModels = [
 
 const allModels = [...featuredModels, ...moreModels]
 
-const cities = ['Mumbai', 'Delhi', 'Bengaluru', 'Goa', 'Hyderabad', 'Pune']
+const cities = ['Jodhpur']
 
 const categories = [
-  'Editorial Bikini',
-  'Commercial Swimwear',
-  'Runway Swimwear',
-  'Resort Lifestyle',
-  'Beauty Swimwear',
-  'Fitness Swimwear',
+  'Call Girl'
 ]
 
 function modelsUrl(filterType, value) {
@@ -288,14 +283,12 @@ function Hero() {
       />
 
       <div className="hero-copy">
-        <p className="eyebrow">Curated bikini model discovery</p>
+        <p className="eyebrow">Curated call girl discovery</p>
 
-        <h1 id="hero-title">Discover professional bikini models.</h1>
+        <h1 id="hero-title">Discover Call girls and escort services.</h1>
 
         <p className="hero-description">
-          Explore professional bikini model profiles across cities and categories.
-          Find the right talent and contact their vendor, agency, or talent
-          representative directly.
+          Explore professional Call Girl profiles across cities and categories.
         </p>
 
         <div className="hero-actions">
@@ -526,15 +519,15 @@ function AllModelsPage() {
             <h1 id="all-models-title">All Models</h1>
 
             <p>
-              Search professional bikini model profiles by name, city, category,
+              Search professional call girl profiles by name, city, category,
               or description. Contact is routed only through the listed sample
               representative.
             </p>
           </div>
 
-          <div className="filter-panel" aria-label="Model search and filters">
+          <div className="filter-panel" aria-label="Call girl search and filters">
             <label>
-              <span>Search models</span>
+              <span>Search Call girls</span>
 
               <input
                 type="search"
@@ -591,7 +584,7 @@ function AllModelsPage() {
             </div>
           ) : (
             <div className="empty-state">
-              <h3>No models found</h3>
+              <h3>No Call girls found</h3>
 
               <p>Try a different search term, city, or category.</p>
 
@@ -635,7 +628,7 @@ function ModelProfilePage({ model }) {
         <main>
           <section className="profile-page section-block">
             <div className="empty-state">
-              <h1>Model profile not found</h1>
+              <h1>Call girl profile not found</h1>
 
               <p>
                 The profile you are looking for is not available in the sample
@@ -643,7 +636,7 @@ function ModelProfilePage({ model }) {
               </p>
 
               <a className="button button-dark" href="/models">
-                Back to models
+                Back to Call girls
               </a>
             </div>
           </section>
@@ -661,7 +654,7 @@ function ModelProfilePage({ model }) {
       <main>
         <section className="profile-hero" aria-labelledby="profile-title">
           <a className="profile-back-link profile-back-link-top" href="/models">
-            Back to models
+            Back to Call girls
           </a>
 
           <div className="profile-gallery" aria-label={`${model.name} portfolio gallery`}>
@@ -740,7 +733,7 @@ function ModelProfilePage({ model }) {
             </div>
 
             <div className="profile-title-block">
-              <p className="eyebrow">Model profile</p>
+              <p className="eyebrow">Call girl profile</p>
 
               <h1 id="profile-title">{model.name}</h1>
 
@@ -833,8 +826,8 @@ function Footer() {
       <p className="footer-brand">Aurory</p>
 
       <p>
-        Premium bikini model discovery. Contact is handled only through listed
-        vendors, agencies, or talent representatives.
+        Premium call girl discovery. Contact is handled only through listed
+       representatives.
       </p>
     </footer>
   )
@@ -851,8 +844,8 @@ function HomePage() {
         <ModelRow
           id="featured"
           eyebrow="Featured profiles"
-          title="Featured Models"
-          description="A curated row of professional bikini model profiles represented through sample vendor details."
+          title="Featured Call girls"
+          description="A curated row of professional call girl profiles ."
           models={featuredModels}
         />
 
@@ -860,8 +853,8 @@ function HomePage() {
           id="recently-added"
           eyebrow="Recently added"
           title="Discover More"
-          description="Additional sample profiles for resortwear, swimwear, beauty, and lifestyle campaigns."
-          models={moreModels}
+          description="Additional profiles for resortwear, swimwear, beauty, and lifestyle campaigns."
+          Call girls={moreModels}
         />
 
         <BrowseSection
